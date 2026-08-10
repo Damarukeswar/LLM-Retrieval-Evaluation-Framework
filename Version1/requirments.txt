@@ -1,0 +1,4 @@
+langchain-community
+sentence-transformers
+langchain-text-splitters
+faiss-cpu
