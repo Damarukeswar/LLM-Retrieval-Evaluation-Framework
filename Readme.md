@@ -144,7 +144,7 @@ The final stage combines retrieval with live external evidence and a local LLM v
 
 ## Dataset
 
-[WELFake Dataset](https://www.kaggle.com/datasets/saurabhshahane/fake-news-classification) — ~72k labeled real/fake news articles, stratified 50% sampled and split 90/10 into an indexed pool and a held-out evaluation pool, plus 20 hand-written synthetic queries for additional retrieval probing.
+[WELFake Dataset](https://www.kaggle.com/datasets/studymart/welfake-dataset-for-fake-news) — ~72k labeled real/fake news articles, stratified 50% sampled and split 90/10 into an indexed pool and a held-out evaluation pool, plus 20 hand-written synthetic queries for additional retrieval probing.
 
 ---
 
