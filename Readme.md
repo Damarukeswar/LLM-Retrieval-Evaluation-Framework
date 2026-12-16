@@ -160,7 +160,7 @@ The final stage combines retrieval with live external evidence and a local LLM v
 
 ## License
 
-No license specified yet.
+
 Dataset
    ↓
 Document Processing
